@@ -15,7 +15,7 @@ Twitch ganha dinheiro com publicidade e taxas de assinatura. Os anunciantes incl
 A Twitch pode gastar cerca de $4.000.000 - $6.000.000 por mês para o tráfego de dados e $771.000 para servidores, segundo estimativa feita em 2019.
 Os servidores utilizados pelas Twitch podem ser próprios ,físicos, ou alugados de outras empresas em nuvens, podendo utilizar ambas opções na utilização de dados usados nos streamers.
 ***
-## Onde estão os times de desenvolvimento?
+## ![](https://static-cdn.jtvnw.net/emoticons/v1/425618/1.0)Onde estão os times de desenvolvimento?
 #### Os times estão localizados em:<br />
 Londres, Reino Unido<br />
 São Francisco, California<br />
