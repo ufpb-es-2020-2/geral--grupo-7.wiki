@@ -22,3 +22,8 @@ São Francisco, California<br />
 Irvine, California<br />
 Seattle, Washington<br />
 Nova Iorque, Nova Iorque<br />
+## Processo de desenvolvimento que usa?
+A equipe de identidade desenvolve e opera vários serviços que permitem que os usuários se conectem com segurança e gerenciem suas identidades no Twitch. Entre esses serviços, o sistema de gerenciamento de dados de privacidade PDMS, capacita a conformidade de privacidade e a tomada de decisões de produtos no Twitch.
+Nosso data pipe recebe mais de 20 bilhões de eventos por dia, e o objetivo do PDMS é usar os dados gerados por dezenas de sistemas em twitch para ajudar os usuários a entender como seus dados são usados ​​e permitir que tenham controle total sobre eles. Fornecemos ferramentas para armazenar, transformar, mover e compreender dados.
+Como engenheiro de software da equipe de identidade, você ajudará a entregar a primeira e a próxima geração da tecnologia de privacidade de dados Twitch. Usando Go e Python, você criará ferramentas confiáveis ​​e escaláveis. Você moldará o trabalho de seus colegas e se reportará ao Gerente de Engenharia de Identidade e Privacidade.
+
