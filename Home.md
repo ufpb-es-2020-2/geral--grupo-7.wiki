@@ -46,7 +46,11 @@ Os servidores utilizados pelas Twitch podem ser próprios ,físicos, ou alugados
   </thead>
   <tbody>
     <tr>
-      <td><a href="/docs/api">Twitch API</a><br><br><a href="/docs/eventsub">EventSub</a><br><br><a href="/docs/extensions">Extensions</a><br><br><a href="/docs/irc">Chatbots &amp; IRC Drops</a><br><br><a href="/docs/pubsub">PubSub</a><br><br><a href="/docs/embed">Embedding Twitch</a><br><br><a href="/docs/drops">Drops</a><br><br><a href="/docs/v5">Legacy Twitch API v5</a></td>
+      <td><a href="https://dev.twitch.tv/docs/api">Twitch API</a><br>
+<br><a href="https://dev.twitch.tv/docs/eventsub">EventSub</a><br>
+<br><a href="https://dev.twitch.tv/docs/extensions">Extensions</a><br>
+<br><a href="https://dev.twitch.tv/docs/irc">Chatbots &amp; IRC Drops</a><br>
+<br><a href="https://dev.twitch.tv/docs/pubsub">PubSub</a><br><br><a href="https://dev.twitch.tv/docs/embed">Embedding Twitch</a><br><br><a href="https://dev.twitch.tv/docs/drops">Drops</a><br><br><a href="https://dev.twitch.tv/docs/v5">Legacy Twitch API v5</a></td>
       <td><a href="/docs/authentication">Authentication</a><br><br><a href="/docs/companies">Organizations</a><br><br><a href="/docs/insights">Insights &amp; Analytics</a><br><br><a href="/docs/mobile-deeplinks">Mobile Deep Links</a><br><br><a href="/docs/video-broadcast">Video Broadcast</a></td>
       <td><a href="/docs/change-log">Changelog</a><br><br><a href="/docs/product-lifecycle">Product Lifecycle</a></td>
     </tr>
