@@ -17,7 +17,7 @@ Os servidores utilizados pelas Twitch podem ser próprios ,físicos, ou alugados
 ***
 
 ## ![](https://static-cdn.jtvnw.net/emoticons/v1/425618/1.0)Onde estão os times de desenvolvimento?
-#### Os times estão localizados em:<br />
+#### ![local](https://cdn.discordapp.com/attachments/622871816524005387/845696266708713542/kisspng-computer-icons-location-al-s-tile-marble-fino-ic-location-symbol-png-circle-location-icon-5a.png)Os times estão localizados em:<br />
 Londres, Reino Unido<br />
 São Francisco, California<br />
 Irvine, California<br />
