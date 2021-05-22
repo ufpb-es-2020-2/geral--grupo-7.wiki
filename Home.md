@@ -27,12 +27,12 @@ Os servidores utilizados pelas Twitch podem ser próprios ,físicos, ou alugados
 <img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1fa-1f1f2.png" width="20" height="20"/> Salt Lake City, Utah<br />
 <img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1e6-1f1fa.png" width="20" height="20"/> Sydney, Australia<br />
 <img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1e7-1f1f7.png" width="20" height="20"/> São Paulo, Brasil<br />
-Paris, França<br />
-Berlin, Alemanha<br />
-Hamburgo, Alemanha<br />
-Tokyo, Japão<br />
+<img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1eb-1f1f7.png" width="20" height="20"/> Paris, França<br />
+<img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1e9-1f1ea.png" width="20" height="20"/> Berlin, Alemanha<br />
+<img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1e9-1f1ea.png" width="20" height="20"/> Hamburgo, Alemanha<br />
+<img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1ef-1f1f5.png" width="20" height="20"/> Tokyo, Japão<br />
 <img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1f8-1f1ec.png" width="20" height="20"/> Singapura, Singapura<br />
-Estocolmo, Suécia<br />
+<img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1f8-1f1ea.png" width="20" height="20"/> Estocolmo, Suécia<br />
 
 
 ## ![](https://www.twitch.tv/creatorcamp/assets/uploads/4head.png)Processo de desenvolvimento que usam
