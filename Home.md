@@ -52,7 +52,7 @@ No entanto, a cultura real do Twitch.tv não é tanto os espectadores discutindo
 
 ***
 ## ![](https://www.twitch.tv/creatorcamp/assets/uploads/bob.png)Requisitos
-<p align="left"><img src="https://media.discordapp.net/attachments/622871816524005387/845689922454683658/comer_como_um_boi.png?width=582&height=437"> </a>
+<p align="left"><https://media.discordapp.net/attachments/622871816524005387/845699006355996732/comer_como_um_boi.png?width=582&height=437"> </a>
 
 
 
