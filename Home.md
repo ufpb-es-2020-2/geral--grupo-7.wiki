@@ -78,5 +78,12 @@ No entanto, a cultura real do Twitch.tv não é tanto os espectadores discutindo
 -Equipes <br />
 -Streamer <br />
 -Softwares para streaming <br />
-
+***
+## Referência:
+HOW Twitch.tv Works and Its Business Model. [S. l.], 1 nov. 2019. Disponível em: https://www.investopedia.com/articles/investing/082115/how-twitchtv-works-and-its-business-model.asp#:~:text=Twitch%20makes%20money%20by%20advertising,practically%20addicted%20to%20video%20games. Acesso em: 21 maio 2021.
+HOW much does it cost to maintain Twitch infrastructure?. [S. l.], 19 maio 2019. Disponível em: https://trembit.com/blog/how-much-does-it-cost-to-maintain-twitch-infrastructure/. Acesso em: 21 maio 2021.
+TWITCH vai permitir que criadores e audiência vejam filmes e séries juntos. [S. l.], 10 abr. 2020. Disponível em: https://canaltech.com.br/entretenimento/twitch-vai-permitir-que-criadores-e-audiencia-vejam-filmes-e-series-juntos-163184/. Acesso em: 21 maio 2021.
+TWITCH Engineering: An Introduction and Overview. [S. l.], 11 maio 2015. Disponível em: https://blog.twitch.tv/en/2015/12/18/twitch-engineering-an-introduction-and-overview-a23917b71a25/. Acesso em: 22 maio 2021.
+PLOT Twitch. [S. l.], 18 nov. 2020. Disponível em: https://blog.mastertech.com.br/sem-categoria/plot-twist/. Acesso em: 20 maio 2021.
+TWITCH Developer Documentation. [S. l.], 22 maio 2021. Disponível em: https://dev.twitch.tv/docs/. Acesso em: 22 maio 2021.
 
