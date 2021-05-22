@@ -79,7 +79,7 @@ No entanto, a cultura real do Twitch.tv não é tanto os espectadores discutindo
 -Streamer <br />
 -Softwares para streaming <br />
 ***
-## Referência:
+## Referências:
 HOW Twitch.tv Works and Its Business Model. [S. l.], 1 nov. 2019. Disponível em: https://www.investopedia.com/articles/investing/082115/how-twitchtv-works-and-its-business-model.asp#:~:text=Twitch%20makes%20money%20by%20advertising,practically%20addicted%20to%20video%20games. Acesso em: 21 maio 2021.
 HOW much does it cost to maintain Twitch infrastructure?. [S. l.], 19 maio 2019. Disponível em: https://trembit.com/blog/how-much-does-it-cost-to-maintain-twitch-infrastructure/. Acesso em: 21 maio 2021.
 TWITCH vai permitir que criadores e audiência vejam filmes e séries juntos. [S. l.], 10 abr. 2020. Disponível em: https://canaltech.com.br/entretenimento/twitch-vai-permitir-que-criadores-e-audiencia-vejam-filmes-e-series-juntos-163184/. Acesso em: 21 maio 2021.
