@@ -32,8 +32,7 @@ Hamburgo, Alemanha<br />
 Tokyo, Japão<br />
 Singapura, Singapura<br />
 Estocolmo, Suécia<br />
-Tokyo, Japão<br />
-Tokyo, Japão<br />
+
 
 ## Processo de desenvolvimento que usa?
 A equipe de identidade desenvolve e opera vários serviços que permitem que os usuários se conectem com segurança e gerenciem suas identidades no Twitch. Entre esses serviços, o sistema de gerenciamento de dados de privacidade PDMS, capacita a conformidade de privacidade e a tomada de decisões de produtos no Twitch.
