@@ -18,7 +18,7 @@ Os servidores utilizados pelas Twitch podem ser próprios ,físicos, ou alugados
 ## Onde estão os times de desenvolvimento?
 #### Os times estão localizados em:<br />
 Londres, Reino Unido<br />
-🇺🇸São Francisco, California<br />
+São Francisco, California<br />
 Irvine, California<br />
 Seattle, Washington<br />
 Cidade de Nova York<br />
