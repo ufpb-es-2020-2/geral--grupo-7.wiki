@@ -25,7 +25,7 @@ Londres, Reino Unido<br />
 <img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1fa-1f1f2.png" width="20" height="20"/> Nova Iorque, Nova Iorque<br />
 <img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1fa-1f1f2.png" width="20" height="20"/> Los Angeles, California<br />
 <img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1fa-1f1f2.png" width="20" height="20"/> Salt Lake City, Utah<br />
-Sydney, Australia<br />
+<img src="https://images.emojiterra.com/twitter/v13.0/128px/1f1e6-1f1fa.png" width="20" height="20"/> Sydney, Australia<br />
 São Paulo, Brasil<br />
 Paris, França<br />
 Berlin, Alemanha<br />
