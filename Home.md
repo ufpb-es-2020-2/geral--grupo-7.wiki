@@ -22,6 +22,19 @@ São Francisco, California<br />
 Irvine, California<br />
 Seattle, Washington<br />
 Nova Iorque, Nova Iorque<br />
+Los Angeles, California<br />
+Salt Lake City, Utah<br />
+Sydney, Australia<br />
+São Paulo, Brasil<br />
+Paris, França<br />
+Berlin, Alemanha<br />
+Hamburgo, Alemanha<br />
+Tokyo, Japão<br />
+Singapura, Singapura<br />
+Estocolmo, Suécia<br />
+Tokyo, Japão<br />
+Tokyo, Japão<br />
+
 ## Processo de desenvolvimento que usa?
 A equipe de identidade desenvolve e opera vários serviços que permitem que os usuários se conectem com segurança e gerenciem suas identidades no Twitch. Entre esses serviços, o sistema de gerenciamento de dados de privacidade PDMS, capacita a conformidade de privacidade e a tomada de decisões de produtos no Twitch.
 Nosso data pipe recebe mais de 20 bilhões de eventos por dia, e o objetivo do PDMS é usar os dados gerados por dezenas de sistemas em twitch para ajudar os usuários a entender como seus dados são usados ​​e permitir que tenham controle total sobre eles. Fornecemos ferramentas para armazenar, transformar, mover e compreender dados.
