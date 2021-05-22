@@ -41,5 +41,7 @@ Como engenheiro de software da equipe de identidade, você ajudará a entregar a
 ## Cultura?
 Twitch.tv, sendo uma plataforma de streaming online, cria uma cultura na internet ao fazer com que as pessoas se agrupam e assistam a um único streamer jogar seu videogame. Esses visualizadores podem discutir uns com os outros ou até mesmo com o streamer usando a função de bate-papo.
 No entanto, a cultura real do Twitch.tv não é tanto os espectadores discutindo uns com os outros, mas a interação do streamer com os telespectadores e vice-versa. 
+## Tecnologias que utilizam
+Go (a maioria das coisas), C / C ++ (parte da decodificação de vídeo), Ruby / Rails (parte da API da Web e dados de backend / administrativos), Ember.js (aplicativo da web).
 
 
