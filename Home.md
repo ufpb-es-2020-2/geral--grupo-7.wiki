@@ -21,4 +21,4 @@ Londres, Reino Unido<br />
 São Francisco, California<br />
 Irvine, California<br />
 Seattle, Washington<br />
-Cidade de Nova York<br />
+Nova Iorque, Nova Iorque<br />
