@@ -36,9 +36,22 @@ Os servidores utilizados pelas Twitch podem ser próprios ,físicos, ou alugados
 
 
 ## ![](https://www.twitch.tv/creatorcamp/assets/uploads/4head.png)Processo de desenvolvimento que usam
-A equipe de identidade desenvolve e opera vários serviços que permitem que os usuários se conectem com segurança e gerenciem suas identidades no Twitch. Entre esses serviços, o sistema de gerenciamento de dados de privacidade PDMS, capacita a conformidade de privacidade e a tomada de decisões de produtos no Twitch.
-Seu data pipe recebe mais de 20 bilhões de eventos por dia, e o objetivo do PDMS é usar os dados gerados por dezenas de sistemas em twitch para ajudar os usuários a entender como seus dados são usados ​​e permitir que tenham controle total sobre eles. A Twitch fornece ferramentas para armazenar, transformar, mover e compreender dados.
-Como engenheiro de software da equipe de identidade, você ajudará a entregar a primeira e a próxima geração da tecnologia de privacidade de dados Twitch. Usando Go e Python, você criará ferramentas confiáveis ​​e escaláveis. Você moldará o trabalho de seus colegas e se reportará ao Gerente de Engenharia de Identidade e Privacidade.
+<table>
+  <thead>
+    <tr>
+      <th>Products</th>
+      <th>Concepts</th>
+      <th>Informative Resources</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="/docs/api">Twitch API</a><br><br><a href="/docs/eventsub">EventSub</a><br><br><a href="/docs/extensions">Extensions</a><br><br><a href="/docs/irc">Chatbots &amp; IRC Drops</a><br><br><a href="/docs/pubsub">PubSub</a><br><br><a href="/docs/embed">Embedding Twitch</a><br><br><a href="/docs/drops">Drops</a><br><br><a href="/docs/v5">Legacy Twitch API v5</a></td>
+      <td><a href="/docs/authentication">Authentication</a><br><br><a href="/docs/companies">Organizations</a><br><br><a href="/docs/insights">Insights &amp; Analytics</a><br><br><a href="/docs/mobile-deeplinks">Mobile Deep Links</a><br><br><a href="/docs/video-broadcast">Video Broadcast</a></td>
+      <td><a href="/docs/change-log">Changelog</a><br><br><a href="/docs/product-lifecycle">Product Lifecycle</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## ![](https://www.twitch.tv/creatorcamp/assets/uploads/kappa.png)Cultura
 Twitch.tv, sendo uma plataforma de streaming online, cria uma cultura na internet ao fazer com que as pessoas se agrupam e assistam a um único streamer jogar seu videogame. Esses visualizadores podem discutir uns com os outros ou até mesmo com o streamer usando a função de bate-papo.
