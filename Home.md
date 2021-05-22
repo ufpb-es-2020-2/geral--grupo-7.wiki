@@ -15,6 +15,7 @@ Twitch ganha dinheiro com publicidade e taxas de assinatura. Os anunciantes incl
 A Twitch pode gastar cerca de $4.000.000 - $6.000.000 por mês para o tráfego de dados e $771.000 para servidores, segundo estimativa feita em 2019.
 Os servidores utilizados pelas Twitch podem ser próprios ,físicos, ou alugados de outras empresas em nuvens, podendo utilizar ambas opções na utilização de dados usados nos streamers.
 ***
+
 ## ![](https://static-cdn.jtvnw.net/emoticons/v1/425618/1.0)Onde estão os times de desenvolvimento?
 #### Os times estão localizados em:<br />
 Londres, Reino Unido<br />
@@ -38,13 +39,18 @@ Estocolmo, Suécia<br />
 A equipe de identidade desenvolve e opera vários serviços que permitem que os usuários se conectem com segurança e gerenciem suas identidades no Twitch. Entre esses serviços, o sistema de gerenciamento de dados de privacidade PDMS, capacita a conformidade de privacidade e a tomada de decisões de produtos no Twitch.
 Nosso data pipe recebe mais de 20 bilhões de eventos por dia, e o objetivo do PDMS é usar os dados gerados por dezenas de sistemas em twitch para ajudar os usuários a entender como seus dados são usados ​​e permitir que tenham controle total sobre eles. Fornecemos ferramentas para armazenar, transformar, mover e compreender dados.
 Como engenheiro de software da equipe de identidade, você ajudará a entregar a primeira e a próxima geração da tecnologia de privacidade de dados Twitch. Usando Go e Python, você criará ferramentas confiáveis ​​e escaláveis. Você moldará o trabalho de seus colegas e se reportará ao Gerente de Engenharia de Identidade e Privacidade.
-## Cultura
+
+## ![](https://www.twitch.tv/creatorcamp/assets/uploads/kappa.png)Cultura
 Twitch.tv, sendo uma plataforma de streaming online, cria uma cultura na internet ao fazer com que as pessoas se agrupam e assistam a um único streamer jogar seu videogame. Esses visualizadores podem discutir uns com os outros ou até mesmo com o streamer usando a função de bate-papo.
 No entanto, a cultura real do Twitch.tv não é tanto os espectadores discutindo uns com os outros, mas a interação do streamer com os telespectadores e vice-versa. 
-## Tecnologias que utilizam
+
+## ![](https://www.twitch.tv/creatorcamp/assets/uploads/vohiyo.png)Tecnologias que utilizam
 <a href="https://golang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="20" height="20"/> </a>Go (a maioria das coisas)<br />
 <p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="20" height="20"/> </a>  C /<a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="20" height="20"/> </a> C++(parte da decodificação de vídeo)<br />
 <a href="https://www.ruby-lang.org/en/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="20" height="20"/> </a>Ruby /<a href="https://rubyonrails.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="20" height="20"/> </a>Rails (parte da API da Web e dados de backend / administrativos)<br />
 <a href="https://emberjs.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ember/ember-original-wordmark.svg" alt="ember" width="20" height="20"/> </a>Ember.js (aplicativo da web).
+
+***
+
 
 
