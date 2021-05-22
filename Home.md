@@ -45,6 +45,6 @@ No entanto, a cultura real do Twitch.tv não é tanto os espectadores discutindo
 <a href="https://golang.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="20" height="20"/> </a>Go (a maioria das coisas)<br />
 <p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="20" height="20"/> </a>  C /<a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="20" height="20"/> </a> C++(parte da decodificação de vídeo)<br />
 Ruby / Rails (parte da API da Web e dados de backend / administrativos)<br />
-Ember.js (aplicativo da web).
+<a href="https://emberjs.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ember/ember-original-wordmark.svg" alt="ember" width="20" height="20"/> </a>Ember.js (aplicativo da web).
 
 
